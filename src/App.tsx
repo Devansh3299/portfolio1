@@ -13,6 +13,7 @@ import {
   ChevronRight,
   Terminal
 } from "lucide-react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { DATA } from "./constants";
 
 const SectionTitle = ({ title, subtitle }: { title: string; subtitle?: string; key?: any }) => (
@@ -444,6 +445,7 @@ export default function App() {
           </div>
         </div>
       </footer>
+      <SpeedInsights />
     </div>
   );
 }
